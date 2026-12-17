@@ -4,9 +4,9 @@ public class Product {
 
 	String name;
 	int price;
-	
+
 	public Product() {
-		this("",0);
+		this("", 0);
 	}
 
 	public Product(String name, int price) {
@@ -14,16 +14,14 @@ public class Product {
 		this.price = price;
 	}
 
-
-
 	public static void main(String[] args) {
 		Product prod = new Product();
-		Product prod1 = new Product("Akash",100);
+		Product prod1 = new Product("Akash", 100);
 		System.out.println("Name is: " + prod.name);
-		System.out.println("Price is: " + prod.price);		
+		System.out.println("Price is: " + prod.price);
 		System.out.println("Name is: " + prod1.name);
-		System.out.println("Price is: " + prod1.price);		
-		
+		System.out.println("Price is: " + prod1.price);
+
 	}
 
 }
